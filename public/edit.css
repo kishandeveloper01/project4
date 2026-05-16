@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.container-fluid img{
+    height: 35px;
+    width: 35px;
+    margin-right: 12px;
+}
+.nav{
+    height: 55px;
+    width: 100%;
+    display: flex;
+    background-color: white;
+    justify-content: start;
+    align-items: center;
+    border-bottom: 0.5px solid black;
+    position: sticky;
+    top: 0;
+}
+.nav *{
+    margin-left: 8px;
+}
+.nav a{
+    text-decoration: none;
+    color: rgb(39, 38, 38);
+    font-weight:500;
+}
+
+.edittab{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+    height: 100vh;
+}
+.edittab .edit{
+    background-color: blueviolet;
+    width: 410px;
+}
+.edittab .edit .editform{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 350px;
+    /* align-items: center; */
+    background-color: rgb(214, 236, 22);
+}
+
+.edittab .edit .inp4{
+    display: flex;
+    flex-direction: row;
+    width: 410px;
+    justify-content: space-between;
+}
+
+.edittab .edit .inp4 .inpa .pricebox{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.edittab .edit input{
+    width: 360px;
+    font-size: 12px;
+    padding: 3px;
+    border: none;
+    border: 1px solid black;
+    border-radius: 0px 3px 3px 0px;
+}
+
+.edittab .edit .inp4 .pricebox{
+    display: flex;
+    align-items: center;
+}
+.edittab .edit .inp4 .pricebox .box{
+    background-color: rgb(20, 220, 73);
+    width: 15px;
+    height: 20px;
+    font-size: 16px;
+    padding-left: 6px;
+    border: 1px solid black;
+    border-radius: 3px 0px 0px 3px;
+}
+.edittab .edit .inp4 .pricebox input{
+    width: 100px;
+}
+.edittab .edit .inp4 input{
+    width: 220px;
+}
+
+.opts{
+    padding: 0px 40px 0px 40px;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+
+}

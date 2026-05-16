@@ -1,0 +1,8 @@
+.foot{
+    background-color: rgb(235, 235, 235);
+    text-align: center;
+    width: 100%;
+    margin-bottom:-15px;
+    font-weight: bold;
+    max-height: 100px;
+}

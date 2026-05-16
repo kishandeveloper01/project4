@@ -1,0 +1,52 @@
+<%-include("../includes/head.ejs")%>
+
+    <%-include("../includes/flash.ejs")%>
+
+<div class="container mt-5" style="height: 100vh;transform: scale(0.85);">
+    <div class="row justify-content-center" style="margin-top: -50px;">
+        <div class="col-md-8">
+
+            <div class="card shadow-lg p-4 rounded-4">
+                <h2 class="text-center mb-4" style="border-bottom: 2px solid green; padding-bottom: 15px;">SignUp on WanderLust</h2>
+
+                <form action="/signup" method="post" novalidate class="needs-validation">
+
+                    <!-- Username -->
+                    <div class="mb-3">
+                        <label class="form-label" style="font-size: 18px;">Username</label>
+                        <input type="text" class="form-control" name="username" required>
+                        <div class="invalid-feedback">Enter username!</div>
+                        <div class="valid-feedback">Look's good</div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label class="form-label" style="font-size: 18px;">Email</label>
+                        <input type="text" class="form-control" name="email" required>
+                        <div class="invalid-feedback">Please enter email!</div>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="mb-3">
+                        <label class="form-label" style="font-size: 18px;">Password</label>
+                        <input type="text" class="form-control" name="password" required>
+                        <div class="invalid-feedback">Password is required!</div>
+                    </div>
+
+                    
+
+                    <!-- Button -->
+                    <div class="d-grid">
+                        <button type="submit" class="btn bg-success text-white btn-lg rounded-3">
+                            SignUp
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+<br><br><br>
+<%-include("../includes/footer.ejs")%>

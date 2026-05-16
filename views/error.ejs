@@ -1,0 +1,14 @@
+<%-include("includes/head.ejs")%>
+<link rel="stylesheet" href="/home.css">
+    <div class="errbox" style="height: 100vh;">
+
+        <br>
+        <div class="alert alert-danger" role="alert">
+            
+                Status Code Error-<%=status%>!
+            <%=message%>
+        </div>
+    </div>
+    <%-include("includes/footer.ejs")%>
+</body>
+</html>

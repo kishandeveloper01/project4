@@ -1,0 +1,52 @@
+    
+<link rel="stylesheet" href="/listing.css">
+
+<%-include("../includes/head.ejs")%>
+
+
+
+<%-include("../includes/filter.ejs")%>
+
+
+
+<div class="body">
+
+        <%-include("../includes/flash.ejs")%>
+        <h1>All Listings</h1>
+        <div class="cardssss">
+            <%for(list of lists){%>
+                <div class="cardddd">
+                    <a href="/listing/<%=list._id%>/show">
+                        <img src="<%=list.image.url%>" alt="img">
+                    </a>
+                        <h6><%=list.title%></h6>
+                        <p>₹<%=list.price%>/night <i class="gst">+18% GST</i></p>
+                </div>
+                <%}%>
+            </div>
+        </div>
+    </div>
+
+    <%-include("../includes/footer.ejs")%>
+
+
+    <script>
+
+    let taxSwitch=document.getElementById("switchCheckReverse")
+    let gst = document.querySelectorAll(".gst")
+    taxSwitch.addEventListener("click",()=>{
+        console.log("clicked")
+        for(g of gst){
+            if(g.style.display!="inline"){
+                g.style.display="inline"
+            }
+
+            else if(g.style.display="inline"){
+                g.style.display="none"
+            }
+        }
+    })
+
+</script>
+</body>
+</html>

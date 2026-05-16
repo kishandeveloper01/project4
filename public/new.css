@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container-fluid img{
+    height: 35px;
+    width: 35px;
+    margin-right: 12px;
+}
+.nav{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    background-color: white;
+    justify-content: start;
+    align-items: center;
+    border-bottom: 0.5px solid black;
+    position: sticky;
+    top: 0;
+}
+.nav *{
+    margin-left: 8px;
+    margin-right: 8px;
+}
+.nav a{
+    text-decoration: none;
+    color: rgb(39, 38, 38);
+    font-weight:500;
+}
+.nav div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+}
+.navbar-nav #add{
+    border-bottom: 3px solid rgb(237, 87, 87);
+}
+.newtab{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+    height: 100vh;
+}
+.newtab .new{
+    background-color: blueviolet;
+    width: 410px;
+}
+.newtab .new .newform{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 350px;
+    /* align-items: center; */
+    background-color: rgb(214, 236, 22);
+}
+
+.newtab .new .inp4{
+    display: flex;
+    flex-direction: row;
+    width: 410px;
+    justify-content: space-between;
+}
+
+.newtab .new .inp4 .inpa .pricebox{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.newtab .new input{
+    width: 380px;
+    font-size: 12px;
+    padding: 3px;
+    border: none;
+    border: 1px solid black;
+    border-radius: 0px 3px 3px 0px;
+}
+
+.new .new .inp4 .pricebox{
+    display: flex;
+    align-items: center;
+}
+.edittab .edit .inp4 .pricebox .box{
+    background-color: rgb(20, 220, 73);
+    width: 15px;
+    height: 20px;
+    font-size: 16px;
+    padding-left: 6px;
+    border: 1px solid black;
+    border-radius: 3px 0px 0px 3px;
+}
+.newtab .new .inp4 .pricebox input{
+    width: 100px;
+    height: 25px;
+}
+.newtab .new .inp4 input{
+    width: 200px;
+    margin-right: 22px;
+}
+
+.opts{
+    padding: 0px 40px 0px 40px;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+
+}
