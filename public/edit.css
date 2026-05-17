@@ -99,3 +99,20 @@
     flex-direction: row;
 
 }
+
+
+.d-flex .btn{
+    background-color: rgb(237, 95, 100);
+    color: white;
+}
+.d-flex .btn:focus{
+    background-color: white  !important;
+    color: rgb(237, 95, 100) !important;
+    border: 1px solid rgb(237, 95, 100) !important;
+}
+
+
+.d-flex .btn:hover{
+    background-color: rgb(237, 95, 100);
+    color: white;
+}
