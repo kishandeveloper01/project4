@@ -57,7 +57,7 @@
       max-width:900px;
       line-height:1.2;
       margin-bottom:20px;
-      animation:fadeUp 1s ease;
+      animation:fadeUp 1.5s ease;
     }
 
     .hero-content p{
@@ -164,7 +164,7 @@
     @keyframes fadeUp{
       from{
         opacity:0;
-        transform:translateY(40px);
+        transform:translateY(150px);
       }
 
       to{
